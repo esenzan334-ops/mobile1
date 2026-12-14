@@ -1,10 +1,11 @@
 import { DarkTheme, DefaultTheme, Stack, ThemeProvider as NavigationThemeProvider } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
-
+ 
 import { ItemsProvider } from '../data/ItemsProvider';
 import { I18nProvider } from '../i18n/I18nProvider';
 import { ThemeProvider, useTheme } from '../theme/ThemeProvider';
+ 
 
 function Navigation() {
   const { colors, isDark } = useTheme();
